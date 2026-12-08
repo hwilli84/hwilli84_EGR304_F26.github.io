@@ -7,7 +7,7 @@ title: PCB Design
 This is the front of the PCB
 
 
-![schematic](Screenshot 2026-11-09 215747.png){style width:"350" height:"300;"}
+![schematic](Screenshot 2026-12-07 205135.png){style width:"350" height:"300;"}
 
 
 ## Back
@@ -15,7 +15,7 @@ This is the front of the PCB
 This is the back of the PCB
 
 
-![schematic](Screenshot 2026-11-09 220006.png){style width:"350" height:"300;"}
+![schematic](Screenshot 2026-12-07 205657.png){style width:"350" height:"300;"}
 
 ## Resouces
 
