@@ -12,11 +12,11 @@
 ---
 
 ## Introduction
-- This datasheet is meant to document the process of taking the sensor measurements from my other teammates and using it to actuate 2 motors and a solenoid.
+- This datasheet is meant to document the process of taking the sensor measurements from my other teammate, Troy and using it to actuate 1 bidirectional motor.
 
 ## Project Summary
-- One motor moves in a single direction that turns a fan to cool a plant. The other motor is bi-directional and moves a shade to give a plant more or less shade. The solenoid is used to just linearly move a water valve on or off to allow water to flow through a pipe towards the plants.
-- The actuators work through input received from Troy's and Carlo's board and then used to drive input output pins on 2 motors and a solenoid. 
+- One motor moves in a single direction that turns a fan to cool a plant.
+- The actuators work through input received from Troy's board and then used to drive input output pins on 1 motor. 
 - For more information about the entire project, please [click here](https://asu-egr304-2026-f.github.io/ASU-EGR304-2026-F-205.github.io/).
 
 ## My Contribution
