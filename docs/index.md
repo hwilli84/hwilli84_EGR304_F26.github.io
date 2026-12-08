@@ -2,10 +2,10 @@
 
 <h1 style="font-size: 32px; font-weight: bold; margin: 10px 0;">Herman Williams' Datasheet</h1>
 <p style="font-size: 14px; color: #555; margin: 5px 0;">as part of</p>
-<h1 style="font-size: 32px; font-weight: bold; margin: 10px 0;">Project B.A.M.F</h1>
+<h1 style="font-size: 32px; font-weight: bold; margin: 10px 0;">Project P.A.M.F</h1>
 <p style="font-size: 14px; color: #555; margin: 5px 0;">for</p>
 <h3 style="font-size: 20px; font-weight: bold; margin: 10px 0;">Team 205</h3>
-<p style="font-size: 14px; font-weight: bold; margin-top: 15px;">Submission: October 30, 2026</p>
+<p style="font-size: 14px; font-weight: bold; margin-top: 15px;">Submission: December 7, 2026</p>
 
 </div>
 
