@@ -32,3 +32,9 @@ title: Component Selection
 **Choice:** Option 1: 1568-11015-ND 5 volts DC solenoid
 
 **Rationale:** This solenoid design is a push solenoid and it is rated for 5 volts which is what the PIC powers. I like it better than option 2 because the shaft looks easier to connect a water valve ring to. As to why I went with this one over option 3, it is because it is way cheaper and more simple to work with.
+
+---
+
+### Summary Table
+
+So to summarize my selection to meet all of the project requirements. I decided to go with for the motors, Option 1: 942-PPN7PA12C1-ND DC motor, because this DC Motor design is where the shaft just comes out straight from the motor instead of having that 90 degree offset like in option 3. As to why I went with this one over option 2, it is because it is cheaper. I also no longer needed a solenoid, mosfet, or even an H-bridge for this project anymore because of my 2 teammates, Jacob and Carlos dropping out of the team.
